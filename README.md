@@ -1,2 +1,1 @@
-# kk-taskboard
-A beautifully designed task management application built with HTML, CSS and JavaScript, featuring task priorities, filters and LocalStorage.
+# Daybook — Project 02\nA warm, editorial-style task list built with vanilla HTML, CSS and JavaScript. Add, edit, complete, filter and clear tasks. Priority labels, progress summary and LocalStorage persistence included.\n\nRun: open `index.html` in a browser or use VS Code Live Server. Tasks remain in this browser on this device.\n
